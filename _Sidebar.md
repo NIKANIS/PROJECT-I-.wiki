@@ -4,3 +4,4 @@
 4. [UI](https://github.com/NIKANIS/PROJECT-I-/wiki/4.-UI)
 5. [Audio](https://github.com/NIKANIS/PROJECT-I-/wiki/5.-Audio)
 6. [Art](https://github.com/NIKANIS/PROJECT-I-/wiki/6.-Art)
+7. [External links](https://github.com/NIKANIS/PROJECT-I-/wiki/7.-External-Links)
