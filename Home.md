@@ -13,7 +13,7 @@ Fatal Fury is a fighting game released in 1991 by SNK Corp. for the Neo Geo plat
 ## Team Members
 * [Nikos Rodriguez](https://github.com/NIKANIS)
 * [Bernat Moreno](https://github.com/bernatmoreno)  
-* David Gómez  
+* [David Gómez](https://github.com/davidgomezupc)  
 * David Rami
 
 ## Team photo
