@@ -4,7 +4,7 @@
  
 Fatal Fury is a fighting game released in 1991 by SNK Corp. for the Neo Geo platform. The game is about a martial arts tournament called “King of Fighters” where our character will fight.
 ## Index 
-1. [ Home](https://github.com/NIKANIS/PROJECT-I-/wiki/1.-Home)
+1. [ Home](https://github.com/NIKANIS/PROJECT-I-/wiki)
 2. [General Analysis](https://github.com/NIKANIS/PROJECT-I-/wiki/2.-General-analysis)
 3. [Design](https://github.com/NIKANIS/PROJECT-I-/wiki/3.-DESIGN)
 4. [UI](https://github.com/NIKANIS/PROJECT-I-/wiki/4.-UI)
